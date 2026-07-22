@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Page</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<style>
+    body{
+        background-image: url("images/background.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .top-banner{
+        background-color: rgb(90, 85, 85);
+        color: white;
+        text-align: center;
+
+    }
+
+    .nav1{
+        color: white;
+        font-family: oblique;
+        font-size: xx-large;
+        background-color: rgba(10, 139, 10, 0.877);
+        text-align: center;
+    }
+    
+    .navbar{
+        background-color: rgb(253, 249, 249);
+        width: 220px;
+        min-height: 650px;
+        color: white;
+
+
+    }
+</style>
+</head>
+<body>
+    <div class="container-fluid">
+    <div class="top-banner">
+
+            <h5> Free Delivery Available for billing above 500/- </h5>
+    </div>
+
+    <nav class="nav1 sticky"><h1>TownBasket 🛍️</h1></nav>
+
+    
+        <div class="row">
+            <div class="col-sm-2">
+                
+                     <nav class="navbar container sticky-top hover text-align=top" >
+            <ul class="navbar-nav" style="padding: 20px;">
+                <li class="nav-item">
+                    <a href="shopping.html" class="btn btn-primary btn-block">Shopping Page</a><br>
+                </li><br>
+                <li class="nav-item">
+                   <a href="cart.html" class="btn btn-primary btn-block">Cart Page</a><br>
+                </li><br>
+                <li class="nav-item">
+                    <a href="myorders.html" class="btn btn-primary btn-block">My Orders</a><br>
+                </li><br>
+                <li class="nav-item">
+                    <a href="login.html" class="btn btn-primary btn-block">Login</a><br>
+                </li>
+                    
+                
+            </ul>
+        </nav>
+            </div>
+
+            <div class="col-sm-10">
+                <img src="images/milk.jpeg" width="100%" height="400px">
+                <marquee direction="left" behavior="scroll"  scrollamount="8px" style="color: green;background: white;"><b>100% fresh and quality items with Best Offers      </b></marquee>
+                <br><br>
+                <h1 style="color: white;background-color: green;text-align: center; width: 100%;">Cool Drinks</h1>
+                
+
+                <div class=" container row ">
+                   
+                 <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/thumbsup.png" width="100%" height="250px">
+                        <h4 class="card-title text-center "> ThumbsUp </h4>
+                         <form name=f2 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹ 90"> /li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'ThumbsUp', 90, 'Bottle')">ADD</button>
+
+                        </form>
+
+                        
+
+                      </div>
+                 </div>
+
+                 <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/sprite.jpeg" width="100%" height="250px">
+                        <h4 class="card-title text-center "> Sprite </h4>
+                         <form name=f1 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹ 90"> /li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'Sprite', 90, 'Bottle')">ADD</button>
+
+                        </form>
+                        
+                        
+
+                      </div>
+                 </div>
+
+
+                 <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/cococola.jpg" width="100%" height="250px">
+                        <h4 class="card-title text-center "> Coco Cola </h4>
+                         <form name=f1 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹ 85"> /li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'Coco Cola', 85, 'Bottle')">ADD</button>
+
+                        </form>
+                        
+                        
+
+                      </div>
+                 </div>
+
+
+
+                 </div>
+                 <br>
+
+                   
+                <div class=" container row ">
+                   
+                 <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/kinleysoda.jpeg" width="100%" height="250px">
+                        <h4 class="card-title text-center "> kinley Soad </h4>
+                         <form name=f1 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹ 30"> /0.5li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'kinley Soda', 30, 'Bottle')">ADD</button>
+
+                        </form>
+                        
+                        
+
+                      </div>
+                 </div>
+
+                  <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/mountaindew.jpg" width="100%" height="250px">
+                        <h4 class="card-title text-center "> Mountain Dew </h4>
+                         <form name=f1 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹ 30"> /0.5 li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'Mountain Dew', 30, 'Bottle')">ADD</button>
+
+                        </form>
+                        
+                        
+
+                      </div>
+                 </div>
+
+
+                 <div class="col-sm-4">
+                      <div class="card " style="width:100%; background-color: blanchedalmond;">
+                        <img class="card-image-top" src="images/MIRINDA.jpg" width="100%" height="250px">
+                        <h4 class="card-title text-center "> Mirinda </h4>
+                         <form name=f1 style="text-align: center;">
+                            Price
+                            <input type="text" style="text-align: center;" readonly value="₹  80"> /li<br><br>
+                            <input type="number" style="text-align: center;" min="1" max="10" value="1"> Bottle<br><br>
+
+                            <button type="button" class="btn btn-block center" style="background-color: green; color: white;" onclick="addToCart(this, 'Mirinda', 80, 'Bottle')">ADD</button>
+
+                        </form>
+                        
+                        
+
+                      </div>
+                 </div>
+                  
+                 </div>
+                 <br>
+                 <br>
+
+
+                  <a href="shopping.html" class="btn  btn-primary btn-block" >Back</a>
+
+
+
+            </div>
+            <script src="cart.js"></script>
+
+</body>
+</html>
